@@ -1,6 +1,3 @@
-# audio-spmc-ringbuffer
-Lock-free SPMC ring buffer pipeline in C++ decoupling 10ms delay-and-sum beamforming from 64ms SRP-PHAT acoustic localization via std::atomic.
-
 # Lock-Free SPMC Audio Processing & SRP-PHAT Localization Pipeline
 
 A low-latency, multi-threaded C++ real-time audio processing pipeline designed for a 4-channel linear microphone array (ReSpeaker model, 16 kHz). It decouples deterministic **10 ms voice beamforming** from computationally intensive **64 ms frequency-domain sound source localization (SRP-PHAT)** using a custom lock-free Single-Producer Multi-Consumer (SPMC) ring buffer.
